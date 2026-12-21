@@ -1,4 +1,4 @@
-##### [Overview](overview) | Part 1: Getting Started with Copilot | [Part 2](Part-2:-Improving-Your-Prompt) | [Part 3](Part-3:-Having-a-Conversation-with-Copilot) | [Part 4](Part-4:-Evaluating-AI-Responses) 
+##### [Overview](overview) | Part 1: Getting Started with Copilot | [Part 2](Part-02) | [Part 3](Part-3:-Having-a-Conversation-with-Copilot) | [Part 4](Part-4:-Evaluating-AI-Responses) 
 
 ## Part 1: Getting Started with Copilot
 
