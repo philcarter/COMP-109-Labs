@@ -22,7 +22,9 @@ Submit your work using the Text Entry option in Canvas.
 
 Include the following:
 
-### [Part 1: Getting Started](/COMP-109-Labs/M01-Copilot/part-01)
+### [Part 1: Getting Started](part-01)
+
+
 
 1.	Two suggestions Copilot provided.
 2.	Your evaluation of the first response.
