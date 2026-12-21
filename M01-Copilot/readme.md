@@ -1,6 +1,6 @@
-#Instructor Notes
+# Instructor Notes
 
-##Alignment With Module 1
+## Alignment With Module 1
 
 This activity connects to your Module 1 online lecture without duplicating its instruction.
 
@@ -13,7 +13,7 @@ Students practice using AI in the context of:
 
 These concepts reinforce SLO1 while establishing foundational AI literacy skills.
 
-##What to Look for When Grading
+## What to Look for When Grading
 
 *Part 1:* Students should recognize that the first prompt produces general recommendations.
 
