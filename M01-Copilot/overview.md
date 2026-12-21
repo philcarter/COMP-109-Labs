@@ -1,5 +1,5 @@
 # Module 1 Copilot Lab: Getting Started with Microsoft Copilot
-##### Overview | [Part 1](Part-01) | [Part 2](Part-02) | [Part 3](Part-03) | [Part 4](Part-04) 
+##### Overview | [Part 1](part-01) | [Part 2](part-02) | [Part 3](part-03) | [Part 4](part-04) 
 
 ## Overview
 
@@ -25,22 +25,22 @@ Submit your work using the Text Entry option in Canvas.
 
 Include the following:
 
-### [Part 1: Getting Started](Part-01)
+### [Part 1: Getting Started](part-01)
 
 1.	Two suggestions Copilot provided.
 2.	Your evaluation of the first response.
 
-### [Part 2: Improving Your Prompt](Part-02)
+### [Part 2: Improving Your Prompt](part-02)
 
 3.	Two differences between Copilot's responses.
 4.	Information that made the improved prompt more effective.
 
-### [Part 3: Follow-Up Conversation](Part-03)
+### [Part 3: Follow-Up Conversation](part-03)
 
 5.	Your original follow-up prompt.
 6.	Your evaluation of Copilot's response.
 
-### [Part 4: Evaluating AI](Part-04)
+### [Part 4: Evaluating AI](part-04)
 
 7.	One recommendation from Copilot and how you would verify it.
 
