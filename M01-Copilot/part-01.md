@@ -1,4 +1,4 @@
-##### [Overview](Overview) | Part 1 | [Part 2](Part-02) | [Part 3](Part-03) | [Part 4](Part-04) 
+##### [Overview](overview) | Part 1 | [Part 2](part-02) | [Part 3](part-03) | [Part 4](part-04) 
 
 ## Part 1: Getting Started with Copilot
 
