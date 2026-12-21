@@ -1,4 +1,4 @@
-### Overview
+# Overview
 
 Artificial intelligence (AI) is changing how people use Microsoft Excel. Microsoft Copilot is an AI assistant that can help you understand spreadsheet concepts, develop formulas, solve problems, and improve your productivity. However, getting useful results from AI requires knowing how to communicate effectively with it.
 
@@ -7,7 +7,7 @@ In this lab, you will learn how to use Microsoft Copilot Chat, write effective p
 **You do not need Copilot installed inside Excel to complete this assignment.**
 
 
-### Learning Objectives
+## Learning Objectives
 
 After completing this lab, you should be able to:
 
@@ -16,3 +16,37 @@ After completing this lab, you should be able to:
 -	Improve AI responses by providing additional context and instructions.
 -	Use follow-up questions to refine Copilot's recommendations.
 -	Evaluate AI-generated information rather than automatically accepting it as correct.
+
+## Submission Instructions
+Submit your work using the Text Entry option in Canvas.
+
+Include the following:
+
+### Part 1: Getting Started
+
+1.	Two suggestions Copilot provided.
+2.	Your evaluation of the first response.
+
+### Part 2: Improving Your Prompt
+
+3.	Two differences between Copilot's responses.
+4.	Information that made the improved prompt more effective.
+
+### Part 3: Follow-Up Conversation
+
+5.	Your original follow-up prompt.
+6.	Your evaluation of Copilot's response.
+
+### Part 4: Evaluating AI
+
+7.	One recommendation from Copilot and how you would verify it.
+
+
+*Important:*
+
+-	Answer all seven questions.
+-	Use your own words when explaining your observations.
+-	Include your original follow-up prompt exactly as you entered it.
+-	You may use Copilot to complete this assignment. In fact, using Copilot is required.
+-	Do not simply copy Copilot's responses as your answers.
+-	You are responsible for evaluating the information Copilot provides.
