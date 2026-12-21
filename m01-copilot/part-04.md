@@ -9,5 +9,3 @@ It is important to evaluate the information before using it in your work. **Insp
 Consider the formulas Copilot recommended in Part 3.
 
 **Question 7:** Identify one formula or Excel recommendation Copilot provided. Explain how you could verify that it is correct using Excel or information from your Module 1 lecture.
-
-You do not need to create or submit an Excel workbook for this lab.
