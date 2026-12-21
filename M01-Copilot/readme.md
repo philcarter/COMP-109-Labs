@@ -13,6 +13,15 @@ Students practice using AI in the context of:
 
 These concepts reinforce SLO1 while establishing foundational AI literacy skills.
 
+## Grading Rubric
+| Criteria | Points |
+| --- | --- |
+| Part 1: Initial Copilot interaction and observations | 5 |
+| Part 2: Comparing and evaluating prompts | 7 |
+| Part 3: Creating and evaluating a follow-up prompt | 5 |
+| Part 4: Evaluating AI-generated information | 3 |
+| **Total** | 20 |
+
 ## What to Look for When Grading
 
 *Part 1:* Students should recognize that the first prompt produces general recommendations.
