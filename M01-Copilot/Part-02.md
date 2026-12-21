@@ -32,9 +32,9 @@ Read Copilot's response.
 
 ### Step 2: Compare the Responses
 
-*Question 3:* How was Copilot's second response different from its first response? Identify at least two differences.
+**Question 3:** How was Copilot's second response different from its first response? Identify at least two differences.
 
-*Question 4:* What additional information in the improved prompt helped Copilot provide a more useful response?
+**Question 4:** What additional information in the improved prompt helped Copilot provide a more useful response?
 
 ### Step 3: Learn an Effective Prompting Technique
 
