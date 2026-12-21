@@ -1,4 +1,4 @@
-##### [Overview](Overview) | [Part 1](Part-01) | [Part 2](Part-02) | Part 3 | [Part 4](Part-04) 
+##### [Overview](overview) | [Part 1](part-01) | [Part 2](part-02) | Part 3 | [Part 4](part-04) 
 
 ## Part 3: Having a Conversation with Copilot
 
