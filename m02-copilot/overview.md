@@ -22,25 +22,24 @@ After completing this lab, you should be able to:
 ## Submission Instructions
 
 Submit your work using the Text Entry option in Canvas.
-
 Organize your submission using these headings:
 
-### [Part 1: Getting Started](Part-01)
+### [Part 1: Asking Copilot for Recommendations](part-01)
 
 1.	Three recommendations from Copilot.
 2.	The recommendation you consider most useful.
 
-### [Part 2: Improving Your Prompt](Part-02)
+### [Part 2: Giving Copilot Specific Requirements](part-02)
 
 3.	Two differences between Copilot's responses.
 4.	Why specific requirements improve AI recommendations.
 
-### [Part 3: Follow-Up Conversation](Part-03)
+### [Part 3: Asking Copilot to Compare Alternatives](part-03)
 
 5.	Copilot's recommended number format.
 6.	A situation where another format might be preferable.
 
-### [Part 4: Evaluating AI](Part-04)
+### [Part 4: Evaluating Copilot's Advice](part-04)
 
 7.	One recommendation you accept and one you would change, with explanations.
 
