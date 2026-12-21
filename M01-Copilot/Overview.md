@@ -22,22 +22,22 @@ Submit your work using the Text Entry option in Canvas.
 
 Include the following:
 
-### [Part 1: Getting Started](part-01)
+### [Part 1: Getting Started](/M01-Copilot/part-01)
 
 1.	Two suggestions Copilot provided.
 2.	Your evaluation of the first response.
 
-### [Part 2: Improving Your Prompt](part-02)
+### [Part 2: Improving Your Prompt](/M01-Copilot/part-02)
 
 3.	Two differences between Copilot's responses.
 4.	Information that made the improved prompt more effective.
 
-### [Part 3: Follow-Up Conversation](part-03)
+### [Part 3: Follow-Up Conversation](/M01-Copilot/part-03)
 
 5.	Your original follow-up prompt.
 6.	Your evaluation of Copilot's response.
 
-### [Part 4: Evaluating AI](part-04)
+### [Part 4: Evaluating AI](/M01-Copilot/part-04)
 
 7.	One recommendation from Copilot and how you would verify it.
 
