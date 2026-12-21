@@ -1,4 +1,6 @@
-# Overview
+# Module 1 Copilot Lab: Getting Started with Microsoft Copilot
+
+## Overview
 
 Artificial intelligence (AI) is changing how people use Microsoft Excel. Microsoft Copilot is an AI assistant that can help you understand spreadsheet concepts, develop formulas, solve problems, and improve your productivity. However, getting useful results from AI requires knowing how to communicate effectively with it.
 
