@@ -1,4 +1,5 @@
 # Module 1 Copilot Lab: Getting Started with Microsoft Copilot
+##### Overview | [Part 1](Part-01) | [Part 2](Part-02) | [Part 3](Part-03) | [Part 4](Part-04) 
 
 ## Overview
 
