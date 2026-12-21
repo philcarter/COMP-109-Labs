@@ -71,7 +71,7 @@ Building AI Skills Across the Course
 I suggest tracking the development of AI skills separately from the traditional Excel learning outcomes.
 
 | Module | New Copilot Skill Primary | SLO
-| --- | --- || --- |
+| --- | --- | --- |
 | 1: Conference Expenses | Writing prompts, improving instructions, asking follow-up questions | SLO1 |
 | 2: Sales Report | Establishing requirements, comparing alternatives, evaluating recommendations | SLO2 |
 | 3: Call Center Staffing | Using Copilot to develop and troubleshoot formulas  To be determined from lecture |
