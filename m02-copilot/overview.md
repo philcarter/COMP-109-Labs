@@ -1,5 +1,5 @@
 # Module 2 Copilot Lab: Using AI to Improve Spreadsheet Presentation
-##### Overview | [Part 1](Part-01) | [Part 2](Part-02) | [Part 3](Part-03) | [Part 4](Part-04) 
+##### Overview | [Part 1](part-01) | [Part 2](part-02) | [Part 3](part-03) | [Part 4](part-04) 
 
 ## Overview
 
