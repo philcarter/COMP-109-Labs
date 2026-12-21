@@ -21,7 +21,7 @@ After completing this lab, you should be able to:
 -	Evaluate AI-generated information rather than automatically accepting it as correct.
 
 ## Submission Instructions
-Submit your work using the Text Entry option in Canvas.
+Submit your work using the Text Entry option in Canvas. You do not need to create or submit an Excel workbook for this lab.
 
 Include the following:
 
