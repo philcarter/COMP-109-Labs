@@ -17,7 +17,7 @@ The report contains the following information:
 Your manager wants the report to look professional and be easy to read.
 
 ### Step 1: Open Microsoft Copilot
-1.	Open your web browser.
+1.	Go to <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a>.
 2.  Start a new conversation.
 
 ### Step 2: Enter This Prompt
