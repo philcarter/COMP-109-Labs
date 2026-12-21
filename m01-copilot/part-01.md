@@ -6,6 +6,8 @@
 
 1.	Open your web browser.
 1.	Go to [Microsoft Copilot](https://copilot.cloud.microsoft/home).
+2.Go to <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a>.
+
 1.	Sign in using your SBCC account if prompted.
 1.	Locate the message box where you can enter questions.
 
