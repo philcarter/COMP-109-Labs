@@ -21,6 +21,6 @@ How can I use Microsoft Excel to track expenses for a conference?
 
 In your Canvas submission, answer:
 
-Question 1: What are two suggestions Copilot provided for tracking conference expenses?
+**Question 1:** What are two suggestions Copilot provided for tracking conference expenses?
 
-Question 2: Was Copilot's response specific enough to help a beginning Excel student create a spreadsheet? Explain briefly.
+**Question 2:** Was Copilot's response specific enough to help a beginning Excel student create a spreadsheet? Explain briefly.
