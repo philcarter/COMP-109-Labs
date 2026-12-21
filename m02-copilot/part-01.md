@@ -33,4 +33,5 @@ Read Copilot's response.
 In your Canvas submission, answer:
 
 **Question 1:** Identify three formatting recommendations Copilot provided.
+
 **Question 2:** Which recommendation do you think would make the biggest improvement to the report? Explain why.
