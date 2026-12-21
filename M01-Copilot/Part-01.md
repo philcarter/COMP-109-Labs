@@ -1,20 +1,20 @@
-### Part 1: Getting Started with Copilot (5 Points)	
+## Part 1: Getting Started with Copilot (5 Points)	
 
-## Step 1: Open Microsoft Copilot
+### Step 1: Open Microsoft Copilot
 
 1.	Open your web browser.
 1.	Go to [Microsoft Copilot](https://copilot.cloud.microsoft/home).
 1.	Sign in using your SBCC account if prompted.
 1.	Locate the message box where you can enter questions.
 
-## Step 2: Enter Your First Prompt
+### Step 2: Enter Your First Prompt
 Copy and paste the following question into Copilot:
 
 	'How can I use Microsoft Excel to track expenses for a conference?'
 
 Read Copilot's response carefully.
 
-## Step 3: Record Your Observations
+### Step 3: Record Your Observations
 
 In your Canvas submission, answer:
 
