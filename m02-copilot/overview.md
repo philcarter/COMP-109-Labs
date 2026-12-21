@@ -3,7 +3,7 @@
 
 ## Overview
 
-In Module 1, you learned how to communicate with Microsoft Copilot by writing prompts and asking follow-up questions. In this lab, you will take those skills further.
+In Module 1 Copilot Lab, you learned how to communicate with Microsoft Copilot by writing prompts and asking follow-up questions. In this lab, you will take those skills further.
 
 You will use Copilot to help make decisions about formatting an Excel sales report. You will also learn how to give Copilot specific requirements, compare its recommendations, and determine whether its suggestions are appropriate.
 
