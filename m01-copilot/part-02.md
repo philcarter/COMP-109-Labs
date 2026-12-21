@@ -10,7 +10,7 @@ A vague prompt may produce a general response. A detailed prompt gives Copilot m
 
 ### Step 1: Enter an Improved Prompt
 
-Start a new Copilot conversation so the previous response does not influence this experiment.
+Start a new Start a new  <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Copilot</a> conversation so the previous response does not influence this experiment.
 
 Copy and paste the following prompt:
 
