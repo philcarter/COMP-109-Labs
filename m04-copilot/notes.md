@@ -1,9 +1,10 @@
 ## Instructor Notes
 
-Primary Outcome: SLO2
-Points: 20
-Estimated Time: 20–25 minutes
-Submission: Canvas Text Entry
+**Module:** 4, Preparing an Investment Report  
+**Points:** 20  
+**Estimated time:** 20–25 minutes  
+**Submission:** Canvas Text Entry  
+**Primary SLO:** SLO2
 
 ### Alignment With Module 4
 
