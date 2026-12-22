@@ -1,4 +1,4 @@
-##### [Overview](overview) | [Part 1](part-01) | [Part 2](part-02) | Part 3 | [Part 4](part-04) 
+##### [Overview](overview) | [Part 1](part-1-asking-copilot-for-recommendations) | [Part 2](part-2-giving-copilot-specific-requirements) | Part 3 | [Part 4](part-4-evaluating-copilots-advice) 
 
 ## Part 3: Asking Copilot to Compare Alternatives
 
