@@ -22,8 +22,11 @@ Your manager wants the report to look professional and be easy to read.
 
 ### Step 2: Enter This Prompt
 >  I am creating a monthly sales report in Microsoft Excel for a small business.
+> 
 >  The report contains product names, units sold, unit prices, and total sales.
+> 
 >  Recommend formatting techniques that would make the report look professional and easy to read.
+>
 >  Explain your recommendations.
 
 Read Copilot's response.
