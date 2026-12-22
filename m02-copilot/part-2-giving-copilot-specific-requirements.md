@@ -10,19 +10,16 @@ For example, a business might have specific formatting standards that employees 
 Start a new  <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Copilot</a> conversation. 
 
 Enter the following prompt:
-```text
-I am preparing a monthly sales report in Microsoft Excel for a business manager.
-
-The report includes product names, units sold, unit prices, and total sales.
-
-Recommend a professional formatting design using these requirements:
-- Use a consistent, easy-to-read font.
-- Use Currency or Accounting formatting for monetary values.
-- Display units sold as whole numbers.
-- Use minimal background colors.
-- Make column headings easy to identify.
-- Avoid unnecessary borders and decorative formatting.
-- Ensure the report remains readable when printed in black and white.
+> I am preparing a monthly sales report in Microsoft Excel for a business manager.
+> The report includes product names, units sold, unit prices, and total sales.
+> Recommend a professional formatting design using these requirements:
+> - Use a consistent, easy-to-read font.
+> - Use Currency or Accounting formatting for monetary values.
+> - Display units sold as whole numbers.
+> - Use minimal background colors.
+> - Make column headings easy to identify.
+> - Avoid unnecessary borders and decorative formatting.
+> - Ensure the report remains readable when printed in black and white.
 
 Present your recommendations in a table with two columns: Excel Element and Recommended Formatting. 
 Briefly explain why each recommendation improves readability.
