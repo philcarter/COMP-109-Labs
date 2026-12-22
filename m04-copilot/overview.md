@@ -21,19 +21,19 @@ After completing this lab, you should be able to:
 
 Submit your work using **Text Entry** in Canvas. Organize your answers using these headings:
 
-#### [Part 1: Asking Copilot to Recommend a Chart](#part-1-asking-copilot-to-recommend-a-chart)
+#### [Part 1: Asking Copilot to Recommend a Chart](part-1-asking-copilot-to-recommend-a-chart)
 1. Copilot's initial chart recommendation and explanation.
 2. Your evaluation of its suitability.
 
-#### [Part 2: Refining the Analytical Question](#part-2-refining-the-analytical-question)
+#### [Part 2: Refining the Analytical Question](part-2-refining-the-analytical-question)
 3. Copilot's revised chart recommendation.
 4. Why changing the question changed the recommended chart.
 
-#### [Part 3: Challenging Misleading Chart Advice](#part-3-challenging-misleading-chart-advice)
+#### [Part 3: Challenging Misleading Chart Advice](part-3-challenging-misleading-chart-advice)
 5. Two potentially misleading chart choices and their effects.
 6. Copilot's recommendations after you challenged those choices.
 
-#### [Part 4: Evaluating Copilot](#part-4-evaluating-copilot)
+#### [Part 4: Evaluating Copilot](part-4-evaluating-copilot)
 7. One useful Copilot recommendation, one limitation, and how you would verify the chart design.
 
 **Important Instructions**
