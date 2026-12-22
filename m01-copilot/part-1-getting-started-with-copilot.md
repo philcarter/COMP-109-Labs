@@ -14,6 +14,8 @@ Copy and paste the following question into Copilot:
 ```text
 How can I use Microsoft Excel to track expenses for a conference?
 ```
+>  How can I use Microsoft Excel to track expenses for a conference?
+
 
 **Read Copilot's response carefully.**
 
