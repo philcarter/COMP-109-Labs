@@ -16,7 +16,7 @@ Your manager wants a **Summary** worksheet showing total revenue, total expenses
 
 #### Step 1: Open Microsoft Copilot
 
-- Go to [Microsoft Copilot](https://copilot.microsoft.com/).
+- Go to <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a>.
 - Start a new conversation.
 
 #### Step 2: Enter This Prompt
