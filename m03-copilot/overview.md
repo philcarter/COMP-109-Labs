@@ -1,6 +1,6 @@
 ## Module 3 Copilot Lab: Using AI to Develop and Troubleshoot Excel Formulas
 
-###### [Overview](#overview) | [Part 1](#part-1-developing-a-formula) | [Part 2](#part-2-improving-formula-recommendations) | [Part 3](#part-3-troubleshooting-errors) | [Part 4](#part-4-evaluating-copilot)
+###### Overview | [Part 1](part-1-developing-a-formula) | [Part 2](part-2-improving-formula-recommendations) | [Part 3](part-3-troubleshooting-errors) | [Part 4](part-4-evaluating-copilot)
 
 ### Overview
 
@@ -21,19 +21,19 @@ After completing this lab, you should be able to:
 
 Submit your work using **Text Entry** in Canvas. Organize your answers using these headings:
 
-#### [Part 1: Developing a Formula](#part-1-developing-a-formula)
+#### [Part 1: Developing a Formula](part-1-developing-a-formula)
 1. Copilot's recommended formula.
 2. Your explanation of how the formula works.
 
-#### [Part 2: Improving Formula Recommendations](#part-2-improving-formula-recommendations)
+#### [Part 2: Improving Formula Recommendations](part-2-improving-formula-recommendations)
 3. The modified formula using cell E2.
 4. Why an absolute reference is necessary.
 
-#### [Part 3: Troubleshooting Errors](#part-3-troubleshooting-errors)
+#### [Part 3: Troubleshooting Errors](part-3-troubleshooting-errors)
 5. The problem with the original formula and Copilot's correction.
 6. Your evaluation of Copilot's test results.
 
-#### [Part 4: Evaluating Copilot](#part-4-evaluating-copilot)
+#### [Part 4: Evaluating Copilot](part-4-evaluating-copilot)
 7. One advantage, one limitation, and how you would verify an AI-generated formula.
 
 **Important Instructions**
