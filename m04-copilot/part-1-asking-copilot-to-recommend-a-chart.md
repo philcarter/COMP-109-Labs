@@ -1,4 +1,4 @@
-###### [Overview](#overview) | Part 1 | [Part 2](#part-2-refining-the-analytical-question) | [Part 3](#part-3-challenging-misleading-chart-advice) | [Part 4](#part-4-evaluating-copilot)
+###### [Overview](overview) | Part 1 | [Part 2](part-2-refining-the-analytical-question) | [Part 3](part-3-challenging-misleading-chart-advice) | [Part 4](part-4-evaluating-copilot)
 
 ### Part 1: Asking Copilot to Recommend a Chart
 
