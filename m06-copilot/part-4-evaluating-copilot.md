@@ -1,4 +1,4 @@
-###### [Overview](overview) | [Part 1: Checking Data Quality](part-1-checking-data-quality) | [Part 2: Refining a Filter Request](part-2-refining-a-filter-request) | [Part 3: Evaluating a Dashboard](part-3-evaluating-a-dashboard) | Part 4: Evaluating Copilot
+###### [Overview](overview) | [Part 1: Checking Data Quality](part-1-checking-data-quality) | [Part 2: Refining a Filter Request](part-2-refining-a-filter-request) | [Part 3: Evaluating a Dashboard](part-3-evaluating-a-dashboard) | Part 4
 
 ### Part 4: Evaluating Copilot
 
