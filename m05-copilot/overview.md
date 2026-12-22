@@ -1,6 +1,6 @@
 ## Module 5 Copilot Lab: Using AI to Plan and Audit Financial Summaries
 
-###### Overview | [Part 1](#part-1-planning-a-multi-sheet-summary) | [Part 2](#part-2-improving-the-prompt) | [Part 3](#part-3-auditing-the-recommendation) | [Part 4](#part-4-evaluating-copilot)
+###### Overview | [Part 1](part-1-planning-a-multi-sheet-summary) | [Part 2](part-2-improving-the-prompt) | [Part 3](part-3-auditing-the-recommendation) | [Part 4](part-4-evaluating-copilot)
 
 ### Overview
 
@@ -21,19 +21,19 @@ After completing this lab, you should be able to:
 
 Submit your work using **Text Entry** in Canvas. Organize your answers using these headings:
 
-#### [Part 1: Planning a Multi-Sheet Summary](#part-1-planning-a-multi-sheet-summary)
+#### [Part 1: Planning a Multi-Sheet Summary](part-1-planning-a-multi-sheet-summary)
 1. Copilot's recommended formula or method.
 2. Assumptions required for its recommendation to work.
 
-#### [Part 2: Improving the Prompt](#part-2-improving-the-prompt)
+#### [Part 2: Improving the Prompt](part-2-improving-the-prompt)
 3. Copilot's revised recommendation.
 4. How your additional constraints improved the advice.
 
-#### [Part 3: Auditing the Recommendation](#part-3-auditing-the-recommendation)
+#### [Part 3: Auditing the Recommendation](part-3-auditing-the-recommendation)
 5. Three verification checks Copilot proposed.
 6. Which check you would perform first and why.
 
-#### [Part 4: Evaluating Copilot](#part-4-evaluating-copilot)
+#### [Part 4: Evaluating Copilot](part-4-evaluating-copilot)
 7. One benefit, one limitation, and a responsible way to use Copilot for financial reporting.
 
 **Important Instructions**
