@@ -1,6 +1,6 @@
 ## Module 4 Copilot Lab: Using AI to Evaluate Financial Charts
 
-###### [Overview](#overview) | [Part 1](#part-1-asking-copilot-to-recommend-a-chart) | [Part 2](#part-2-refining-the-analytical-question) | [Part 3](#part-3-challenging-misleading-chart-advice) | [Part 4](#part-4-evaluating-copilot)
+###### Overview | [Part 1](part-1-asking-copilot-to-recommend-a-chart) | [Part 2](part-2-refining-the-analytical-question) | [Part 3](part-3-challenging-misleading-chart-advice) | [Part 4](part-4-evaluating-copilot)
 
 ### Overview
 
