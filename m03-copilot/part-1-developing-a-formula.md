@@ -25,8 +25,9 @@ You are helping a company determine whether call center employees worked overtim
 
 #### Step 2: Enter This Prompt
 
-> I am a college student learning Microsoft Excel 365/2021. I am creating a staffing worksheet for a customer service call center. Column B contains hours worked. I need a formula in C2 that displays "Overtime" when an employee worked more than 40 hours and "Regular" when they worked 40 hours or less. Recommend the formula and explain how it works.
-
+```Text
+I am a college student learning Microsoft Excel 365/2021. I am creating a staffing worksheet for a customer service call center. Column B contains hours worked. I need a formula in C2 that displays "Overtime" when an employee worked more than 40 hours and "Regular" when they worked 40 hours or less. Recommend the formula and explain how it works.
+```
 Read Copilot's response.
 
 #### Step 3: Answer the Questions
