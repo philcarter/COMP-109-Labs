@@ -67,3 +67,5 @@ This is a logic error, not a syntax error. The three tests cover below, at, and 
 - Look for correct formulas, explanations of reference behavior, and recognition of the reversed IF outputs.
 - For Question 6, strong answers explain why testing 38, 40, and 45 hours is useful.
 - For Question 7, students should distinguish Copilot's suggested tests from independently verifying results in Excel.
+
+---
