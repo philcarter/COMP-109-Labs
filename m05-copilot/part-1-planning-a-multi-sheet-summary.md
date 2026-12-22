@@ -1,4 +1,4 @@
-###### [Overview](#overview) | Part 1 | [Part 2](#part-2-improving-the-prompt) | [Part 3](#part-3-auditing-the-recommendation) | [Part 4](#part-4-evaluating-copilot)
+###### [Overview](overview) | Part 1 | [Part 2](part-2-improving-the-prompt) | [Part 3](part-3-auditing-the-recommendation) | [Part 4](part-4-evaluating-copilot)
 
 ### Part 1: Planning a Multi-Sheet Summary
 
