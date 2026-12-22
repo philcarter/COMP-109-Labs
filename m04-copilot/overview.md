@@ -38,7 +38,7 @@ Submit your work using **Text Entry** in Canvas. Organize your answers using the
 
 **Important Instructions**
 - Answer all seven questions.
-- Use [Microsoft Copilot](https://copilot.microsoft.com/) to complete the activity.
+- Use <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a> to complete the activity.
 - Explain your decisions in your own words, rather than copying Copilot's explanations.
 - You may refer to your Module 4 lectures.
 - Do not upload private financial records or personal information.
