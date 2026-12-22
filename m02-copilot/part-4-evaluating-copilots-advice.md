@@ -1,4 +1,4 @@
-##### [Overview](overview) | [Part 1](part-01) | [Part 2](part-02) | [Part 3](part-03) | Part 4
+##### [Overview](overview) | [Part 1](part-1-asking-copilot-for-recommendations) | [Part 2](part-2-giving-copilot-specific-requirements) | [Part 3](part-3-asking-copilot-to-compare-alternatives) | Part 4 
 
 ## Part 4: Evaluating Copilot's Advice
 AI-generated recommendations should always be evaluated.
