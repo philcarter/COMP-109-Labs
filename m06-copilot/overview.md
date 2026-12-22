@@ -1,4 +1,4 @@
-###### Overview | [Part 1: Checking Data Quality](part-1-checking-data-quality) | [Part 2: Refining a Filter Request](part-2-refining-a-filter-request) | [Part 3: Evaluating a Dashboard](part-3-evaluating-a-dashboard) | [Part 4: Evaluating Copilot](part-4-evaluating-copilot)
+###### Overview | [Part 1](part-1-checking-data-quality) | [Part 2](part-2-refining-a-filter-request) | [Part 3](part-3-evaluating-a-dashboard) | [Part 4](part-4-evaluating-copilot)
 
 ### Overview
 
@@ -17,7 +17,7 @@ After completing this lab, you should be able to:
 
 Submit your work using **Text Entry** in Canvas. Organize your answers under these headings:
 
-#### Part 1: Checking Data Quality
+#### Part 1: Checking Data Quality 
 1. Three checks Copilot recommended.
 2. Why one check matters before analyzing employment data.
 
