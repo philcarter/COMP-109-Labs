@@ -1,5 +1,11 @@
 ## Instructor Notes
 
+**Module:** 3, Staffing a Call Center  
+**Points:** 20  
+**Estimated time:** 20–25 minutes  
+**Submission:** Canvas Text Entry  
+**Primary SLO:** SLO3
+
 ### Alignment With Module 3
 
 The activity supports the following topics from the Module 3 lectures:
