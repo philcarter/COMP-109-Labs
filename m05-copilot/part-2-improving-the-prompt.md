@@ -1,3 +1,5 @@
+###### [Overview](#overview) | [Part 1](#part-1-planning-a-multi-sheet-summary) | Part 2 | [Part 3](#part-3-auditing-the-recommendation) | [Part 4](#part-4-evaluating-copilot)
+
 ### Part 2: Improving the Prompt
 
 A good reporting solution should continue working when the workbook changes.
