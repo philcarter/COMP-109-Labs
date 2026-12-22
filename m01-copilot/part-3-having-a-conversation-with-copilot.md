@@ -12,13 +12,15 @@ Continue the conversation from Part 2.
 
 Enter:
 
-> Explain how I can calculate the total conference expenses and remaining budget using basic Excel formulas. Include example cell references and explain how the formulas work.
+> Explain how I can calculate the total conference expenses and remaining budget using basic Excel formulas.
+>
+> Include example cell references and explain how the formulas work.
 
 Review Copilot's response.
 
 ### Step 2: Create Your Own Follow-Up Prompt
 
-Now write one original follow-up prompt asking Copilot to clarify or improve something in its explanation.
+Now write one **original** follow-up prompt asking Copilot to clarify or improve something in its explanation.
 
 For example, you might ask Copilot to:
 
