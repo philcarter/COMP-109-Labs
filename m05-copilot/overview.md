@@ -1,6 +1,6 @@
 ## Module 5 Copilot Lab: Using AI to Plan and Audit Financial Summaries
 
-###### [Overview](#overview) | [Part 1](#part-1-planning-a-multi-sheet-summary) | [Part 2](#part-2-improving-the-prompt) | [Part 3](#part-3-auditing-the-recommendation) | [Part 4](#part-4-evaluating-copilot)
+###### Overview | [Part 1](#part-1-planning-a-multi-sheet-summary) | [Part 2](#part-2-improving-the-prompt) | [Part 3](#part-3-auditing-the-recommendation) | [Part 4](#part-4-evaluating-copilot)
 
 ### Overview
 
