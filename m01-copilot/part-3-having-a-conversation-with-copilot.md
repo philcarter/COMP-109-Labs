@@ -12,9 +12,7 @@ Continue the conversation from Part 2.
 
 Enter:
 
-```text
-Explain how I can calculate the total conference expenses and remaining budget using basic Excel formulas. Include example cell references and explain how the formulas work.
-```
+> Explain how I can calculate the total conference expenses and remaining budget using basic Excel formulas. Include example cell references and explain how the formulas work.
 
 Review Copilot's response.
 
