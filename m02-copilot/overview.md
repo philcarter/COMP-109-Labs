@@ -1,5 +1,5 @@
 # Module 2 Copilot Lab: Using AI to Improve Spreadsheet Presentation
-##### Overview | [Part 1](part-01) | [Part 2](part-02) | [Part 3](part-03) | [Part 4](part-04) 
+##### Overview | [Part 1](part-1-asking-copilot-for-recommendations) | [Part 2](part-2-giving-copilot-specific-requirements) | [Part 3](part-3-asking-copilot-to-compare-alternatives) | [Part 4](part-4-evaluating-copilots-advice) 
 
 ## Overview
 
@@ -24,22 +24,22 @@ After completing this lab, you should be able to:
 Submit your work using the Text Entry option in Canvas.
 Organize your submission using these headings:
 
-### [Part 1: Asking Copilot for Recommendations](part-01)
+### [Part 1: Asking Copilot for Recommendations](part-1-asking-copilot-for-recommendations)
 
 1.	Three recommendations from Copilot.
 2.	The recommendation you consider most useful.
 
-### [Part 2: Giving Copilot Specific Requirements](part-02)
+### [Part 2: Giving Copilot Specific Requirements](part-2-giving-copilot-specific-requirements)
 
 3.	Two differences between Copilot's responses.
 4.	Why specific requirements improve AI recommendations.
 
-### [Part 3: Asking Copilot to Compare Alternatives](part-03)
+### [Part 3: Asking Copilot to Compare Alternatives](part-3-asking-copilot-to-compare-alternatives)
 
 5.	Copilot's recommended number format.
 6.	A situation where another format might be preferable.
 
-### [Part 4: Evaluating Copilot's Advice](part-04)
+### [Part 4: Evaluating Copilot's Advice](part-4-evaluating-copilots-advice)
 
 7.	One recommendation you accept and one you would change, with explanations.
 
