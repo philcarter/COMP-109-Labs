@@ -1,4 +1,4 @@
-###### [Overview](#overview) | Part 1 | [Part 2](#part-2-improving-formula-recommendations) | [Part 3](#part-3-troubleshooting-errors) | [Part 4](#part-4-evaluating-copilot)
+###### [Overview](overview) | Part 1 | [Part 2](part-2-improving-formula-recommendations) | [Part 3](part-3-troubleshooting-errors) | [Part 4](part-4-evaluating-copilot)
 
 ### Part 1: Developing a Formula
 
