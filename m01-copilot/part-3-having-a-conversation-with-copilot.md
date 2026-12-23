@@ -30,7 +30,7 @@ For example, you might ask Copilot to:
 -	Present the information differently.
 -	Identify a possible mistake in a formula.
 
-You must write your own prompt rather than copying one of these suggestions word for word.
+You must write your own prompt rather than copying one of these suggestions word for word. Ask Copilot to simplify its recommendation using Excel concepts you have already learned. Be sure to tell Copilot which concepts you are familiar with.
 
 ### Step 3: Answer the Questions
 
