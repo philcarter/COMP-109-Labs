@@ -5,7 +5,7 @@
 
 Artificial intelligence (AI) is changing how people use Microsoft Excel. Microsoft Copilot is an AI assistant that can help you understand spreadsheet concepts, develop formulas, solve problems, and improve your productivity. However, getting useful results from AI requires knowing how to communicate effectively with it.
 
-In this lab, you will learn how to use Microsoft Copilot Chat, write effective prompts, improve AI-generated responses, and evaluate the information Copilot provides. 
+In this lab, you will learn how to use Microsoft Copilot Chat, write effective prompts, improve AI-generated responses, and evaluate the information Copilot provides. This lab uses the free, web-based version of Microsoft Copilot. No paid Copilot subscription or integration with Microsoft Excel is required.
 
 The purpose of this lab is not to have Copilot complete your Excel assignments. Instead, you will learn how to use artificial intelligence as a learning and productivity tool. You are responsible for understanding, implementing, and verifying any recommendations provided by AI.
 
