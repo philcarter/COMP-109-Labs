@@ -1,92 +1,104 @@
 # Instructor Notes
 
-## Alignment With Module 2
-The activity directly supports the following topics from my Module 2 lecture:
+## Assignment Specifications
 
-|Lecture Topic | Copilot Lab Connection|
+| Item | Description |
 | --- | --- |
-|Formatting Numbers | Comparing Currency and Accounting formats | 
-|Formatting Cell Text | Selecting readable fonts and headings |
-|Fill Colors and Backgrounds| Restricting unnecessary colors |
-|Formatting Worksheet Cells | Improving alignment and readability |
-|Applying Cell Styles | Encouraging consistent formatting |
-|Copying and Pasting Formats| Recognizing the importance of consistency |
-|Conditional Formatting | Potential topic for a later AI activity |
+| Module | 2 – Creating a Sales Report |
+| Lab title | Using AI to Improve Spreadsheet Presentation |
+| Points | 20 |
+| Estimated time | 20–25 minutes |
+| Submission | Canvas Text Entry |
+| Primary SLO supported | SLO2 |
+| New AI competency | Establishing constraints and comparing alternatives |
+| Reinforced AI competency | Prompting, follow-up questions, and critical evaluation |
+| Required software | Web-based Microsoft Copilot Chat |
+| Excel workbook submission | Not required |
 
-I deliberately avoided requiring students to demonstrate every formatting command because those skills are already assessed through Cengage SAM.
-Instead, students learn to communicate formatting requirements to AI and critically evaluate the recommendations.
+## Alignment With Module 2
+
+| Lecture Topic | Copilot Lab Connection |
+| --- | --- |
+| Formatting Numbers | Currency and Accounting formats |
+| Formatting Cell Text | Font consistency and readability |
+| Fill Colors and Backgrounds | Appropriate use of colors |
+| Formatting Worksheet Cells | Alignment and presentation |
+| Applying Cell Styles | Consistency across worksheets |
+| Copying and Pasting Formats | Maintaining formatting standards |
+| Formatting for Printing | Black-and-white readability |
+| Data Integrity | Displayed precision versus underlying values |
+| Conditional Formatting | Reserved for a future AI activity |
+
+The lab intentionally does not require students to demonstrate every Excel formatting command because those skills are already assessed through Cengage SAM.
 
 ## SLO Alignment
 
-Primary Outcome: SLO2
+**SLO2:** Enhance data presentation with lists, illustrations, charts, and other advanced formatting.
 
-Enhance data presentation with lists, illustrations, charts, and other advanced formatting.
-
-Although the activity includes some fundamental Excel concepts, I would assess it primarily under SLO2.
-
-This keeps the outcome alignment focused, as you requested.
+The lab supports SLO2 by developing students' ability to evaluate formatting decisions. Because students do not submit an Excel workbook, the lab provides supporting evidence rather than a direct assessment of their ability to apply Excel formatting.
 
 ## Expected Student Learning
 
 Students should discover that:
 
-- Vague prompts generally provide broad recommendations.
-- Specific instructions help Copilot produce more targeted responses.
+- Specific requirements help Copilot produce targeted recommendations.
 - Formatting decisions depend on the audience and purpose.
 - Copilot can compare alternatives but does not always identify the best solution.
 - Good spreadsheet design emphasizes readability and consistency.
-- Currency vs. Accounting
+- Number formats change the display of numerical values without changing the underlying values.
 
-Students should recognize that neither format is universally better.
+### Currency vs. Accounting
 
-**Currency** is useful for general monetary values.
-**Accounting** is particularly useful for financial reports where aligning currency symbols, decimal places, and zero values improves readability.
+Neither format is universally better. Currency is useful for general monetary values; Accounting aligns currency symbols and decimal places and typically displays zeros as dashes. Negative-number display may vary by settings.
 
 Accept either recommendation when supported by reasonable justification.
 
 ## Grading Rubric
+
 | Criteria | Points |
-| --- | --- |
-| Part 1: Identifying and evaluating formatting recommendations | 5 |
-| Part 2: Using specific requirements to improve AI responses | 7 |
-| Part 3: Comparing recommendations and alternatives | 5 |
-| Part 4: Critically evaluating AI recommendations | 3 |
-| **Total** | 20 |
+| --- | ---: |
+| Q1 – Identify three formatting recommendations | 2 |
+| Q2 – Evaluate the most useful recommendation | 2 |
+| Q3 – Identify meaningful differences between responses | 3 |
+| Q4 – Explain the importance of requirements and constraints | 3 |
+| Q5 – Identify and explain Copilot's recommended format | 2 |
+| Q6 – Develop and evaluate an original follow-up prompt | 3 |
+| Q7 – Critically evaluate formatting recommendations | 5 |
+| **Total** | **20** |
 
 ## Grading Considerations
 
-Copilot may generate different responses for different students.
+| Question | What to look for |
+| --- | --- |
+| Q1 | Three identifiable formatting recommendations. |
+| Q2 | A meaningful explanation related to readability or presentation. |
+| Q3 | Specific differences rather than simply stating that the second response was better. |
+| Q4 | Understanding that AI needs explicit requirements and audience information. |
+| Q5 | An accurate description of Copilot's recommendation and reasoning. |
+| Q6 | An original prompt that meaningfully challenges or clarifies the recommendation, with an evaluation of the response. |
+| Q7 | Independent judgment supported by principles from the lecture. |
 
-I recommend grading based on:
+Students may receive different AI-generated responses. Grade their reasoning, understanding, and evaluation rather than expecting identical answers.
 
-- Whether students completed the AI interactions.
-- Whether they identified meaningful differences.
-- Whether their explanations demonstrate understanding.
-- Whether they can justify accepting or rejecting AI recommendations.
+## Building AI Skills Across the Course
 
-Do not require identical responses.
-
-Building AI Skills Across the Course
-
-I suggest tracking the development of AI skills separately from the traditional Excel learning outcomes.
-
-| Module | New Copilot Skill Primary | SLO
+| AI competency | Module 1 | Module 2 |
 | --- | --- | --- |
-| 1: Conference Expenses | Writing prompts, improving instructions, asking follow-up questions | SLO1 |
-| 2: Sales Report | Establishing requirements, comparing alternatives, evaluating recommendations | SLO2 |
-| 3: Call Center Staffing | Using Copilot to develop and troubleshoot formulas  To be determined from lecture |
+| Accessing Copilot | Introduced | Reinforced |
+| Writing basic prompts | Introduced | Reinforced |
+| Providing context | Introduced | Reinforced |
+| Specifying response format | Introduced | Reinforced |
+| Asking original follow-up questions | Introduced | Reinforced |
+| Establishing constraints | — | Introduced |
+| Comparing alternative solutions | — | Introduced |
+| Challenging recommendations | — | Introduced |
+| Evaluating technical accuracy | Introduced | Reinforced |
+| Evaluating business appropriateness | — | Introduced |
 
-This creates a progression:
+- Module 1: How do I ask AI a useful question?
+- Module 2: How do I communicate requirements, compare alternatives, and make informed decisions?
+- Module 3 (proposed): How can AI help me develop, troubleshoot, and verify Excel solutions?
 
-Module 1: How do I ask Copilot a useful question?
-Module 2: How do I get Copilot to follow my specific requirements?
-Module 3: How can Copilot help me solve a more complex Excel problem?
+## Before Publishing
 
-Each lab introduces a distinct AI skill rather than repeating the same exercise with a different spreadsheet topic.
-
-My Recommendation
-
-I would keep Module 2 at 20 points and approximately 20–25 minutes, matching Module 1.
-I also recommend keeping the seven-question format consistent for now. Students will become familiar with the submission structure, and grading should remain manageable.
-One deliberate choice is that students are not required to create another Excel workbook. The SAM projects already assess their Excel skills, while these labs assess their ability to use Copilot effectively.
-The main advancement from Module 1 is moving from basic prompting to directing AI with explicit requirements and challenging its recommendations. That is a useful skill students can carry into every subsequent module.
+Verify student access to the web-based Copilot environment and test the prompts using a student account. The lab does not require an integrated or paid Copilot subscription.
