@@ -6,7 +6,7 @@
 
 In Module 1, you learned how to communicate with Microsoft Copilot by writing effective prompts, providing context, asking follow-up questions, and evaluating AI-generated responses.
 
-In this lab, you will build on those skills by using Copilot to help make formatting decisions for an Excel sales report.
+In this lab, you will build on those skills by using Copilot to help make formatting decisions for an Excel sales report. This lab also uses the free, web-based version of Microsoft Copilot. No paid Copilot subscription or integration with Microsoft Excel is required.
 
 Professional spreadsheet formatting is more than making a worksheet look attractive. Formatting should make information easier to read, understand, and interpret. Businesses may also have established formatting standards that employees are expected to follow.
 
