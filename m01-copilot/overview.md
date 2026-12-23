@@ -13,8 +13,7 @@ The purpose of this lab is not to have Copilot complete your Excel assignments. 
 >
 > Do not enter confidential, personal, financial, or employment-related information into Copilot or other AI applications. Use fictional or sample data when practicing with AI.
 
-**You do not need Copilot installed inside Excel to complete this assignment.**
-
+**You do not need Copilot installed inside Excel to complete this assignment.** In this course, we will use Microsoft Copilot Chat through a web browser. Copilot Chat does not automatically see the workbook you are working on in Excel. You must provide relevant information, such as column headings, cell references, sample data, or a description of the problem.
 
 ## Learning Objectives
 
