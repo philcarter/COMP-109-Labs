@@ -49,12 +49,21 @@ Include the following:
 
 7.	One recommendation from Copilot and how you would verify it.
 
-
 *Important:*
 
 -	Answer all seven questions.
 -	Use your own words when explaining your observations.
 -	Include your original follow-up prompt exactly as you entered it.
--	You may use Copilot to complete this assignment. In fact, using Copilot is required.
+- You are required to use an AI tool to complete this assignment. I recommend Microsoft Copilot. See the section below for more details.
 -	Do not simply copy Copilot's responses as your answers.
 -	You are responsible for evaluating the information Copilot provides.
+
+### Artificial Intelligence Tools
+
+Throughout this course, we will use Microsoft Copilot to explore how artificial intelligence can assist with learning and working with Excel.
+
+Although the lab instructions reference Microsoft Copilot, you may use ChatGPT as an alternative. No paid AI subscription is required.
+
+AI-generated responses may vary depending on the application used, even when identical prompts are submitted. Your work will be evaluated based on your understanding, reasoning, and ability to critically evaluate AI-generated recommendations, rather than receiving a specific response.
+
+If you use an AI application other than Microsoft Copilot, identify which application you used when submitting your lab assignment.
