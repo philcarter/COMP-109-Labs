@@ -2,6 +2,16 @@
 
 ### Part 4: Evaluating Copilot
 
-AI can help plan and review financial reports, but the person preparing the report remains responsible for accuracy.
+AI can help you plan a reporting system, compare Excel formulas, explain dependencies, and develop a list of audit checks.
 
-**Question 7:** Describe one benefit and one limitation of using Copilot to summarize data from multiple worksheets or workbooks. Explain one step you would take to verify a financial report before sharing it with a manager.
+However, AI advice is not evidence that the actual workbook is correct. Even a valid formula can include the wrong sources, and a report can be outdated if external links have not been refreshed.
+
+**Question 7:** Based on your experience in this lab:
+
+- Identify one benefit of using Copilot to plan or audit a multi-worksheet report.
+- Identify one limitation or risk of relying on its recommendations.
+- Describe a specific independent check you would carry out in Excel before sharing a financial summary with a manager.
+
+Use an example from this lab to support your answer. Simply asking Copilot to confirm its own recommendation is not independent verification.
+
+**Inspect what you expect!**
