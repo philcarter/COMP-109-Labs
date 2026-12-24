@@ -1,41 +1,45 @@
-###### [Overview](overview) | Part 1 | [Part 2](part-2-improving-formula-recommendations) | [Part 3](part-3-troubleshooting-errors) | [Part 4](part-4-evaluating-copilot)
+##### [Overview](overview) | Part 1 | [Part 2](part-2-giving-copilot-specific-requirements) | [Part 3](part-3-asking-copilot-to-compare-alternatives) | [Part 4](part-4-evaluating-copilots-advice)
 
-### Part 1: Developing a Formula
+## Part 1: Asking Copilot for Recommendations
 
-**Scenario**
+### Scenario
 
-You are helping a company determine whether call center employees worked overtime. For this fictional staffing worksheet, an employee who works more than 40 hours per week is classified as **Overtime**. An employee who works 40 hours or less is classified as **Regular**.
+You work for a small business that sells office supplies. Your manager has asked you to prepare a monthly sales report.
 
-The classification is a simplified business rule for this exercise, not a calculation of overtime pay.
+The report contains the following information:
 
-| Row | Column A | Column B | Column C |
-| --- | --- | ---: | --- |
-| 1 | Employee | Hours Worked | Status |
-| 2 | Employee 1 | 42 | |
-| 3 | Employee 2 | 38 | |
-| 4 | Employee 3 | 45 | |
+| Product | Units Sold | Unit Price | Total Sales |
+| --- | ---: | ---: | ---: |
+| Paper | 250 | $8.50 | $2,125.00 |
+| Pens | 400 | $2.25 | $900.00 |
+| Notebooks | 175 | $6.75 | $1,181.25 |
+| Folders | 300 | $3.50 | $1,050.00 |
 
-Before asking Copilot, consider which Excel function from Module 3 could be used to make this decision.
+Your manager wants the report to look professional and be easy to read.
 
-#### Step 1: Open Microsoft Copilot
+### Step 1: Open Microsoft Copilot
 
-- Go to <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a>.
-- Start a new conversation.
+1. Open <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot Chat</a> in your web browser.
+2. Start a new conversation.
 
-#### Step 2: Enter This Prompt
+Remember that Copilot Chat cannot automatically see the worksheet you are working on. You must provide the information necessary for Copilot to understand your task.
 
-> I am a college student learning Microsoft Excel. I am creating a staffing worksheet for a customer service call center.
+### Step 2: Enter This Prompt
+
+> I am creating a monthly sales report in Microsoft Excel for a small business.
 >
-> Column B contains weekly hours worked as numbers. The first employee's hours are in B2.
+> The report contains product names, units sold, unit prices, and total sales.
 >
-> I need a formula in C2 that displays "Overtime" when the employee worked more than 40 hours and "Regular" when the employee worked 40 hours or less.
+> Recommend formatting techniques that would make the report look professional and easy to read.
 >
-> Use the IF function. Provide the formula and explain its logical test and the two possible results in beginner-friendly terms.
+> Explain your recommendations.
 
-Read Copilot's response. Compare the formula to the business rule.
+Read Copilot's response carefully.
 
-#### Step 3: Answer the Questions
+Consider whether Copilot's recommendations are consistent with the formatting principles discussed in your Module 2 lecture.
 
-**Question 1:** What formula did Copilot recommend?
+### Step 3: Answer the Questions
 
-**Question 2:** Explain in your own words how the formula works. What is the logical test, what happens when the test is true or false, and what result should an employee who worked exactly 40 hours receive?
+**Question 1:** Identify three formatting recommendations Copilot provided.
+
+**Question 2:** Which recommendation do you think would make the biggest improvement to the report? Explain why.
