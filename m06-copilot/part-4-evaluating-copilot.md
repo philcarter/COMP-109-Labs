@@ -1,7 +1,17 @@
-###### [Overview](overview) | [Part 1: Checking Data Quality](part-1-checking-data-quality) | [Part 2: Refining a Filter Request](part-2-refining-a-filter-request) | [Part 3: Evaluating a Dashboard](part-3-evaluating-a-dashboard) | Part 4
+###### [Overview](overview) | [Part 1](part-1-checking-data-quality) | [Part 2](part-2-refining-a-filter-request) | [Part 3](part-3-evaluating-a-dashboard) | Part 4
 
 ### Part 4: Evaluating Copilot
 
-Copilot can help turn business questions into analysis plans, but it cannot independently verify records it has not examined.
+Copilot can help translate business questions into analysis plans, suggest filtering criteria, recommend summary statistics, and identify potential dashboard problems.
 
-**Question 7:** Describe one benefit and one limitation of using Copilot to analyze employment data. Explain one way you would verify its recommendations using Excel before sharing a report with a manager.
+However, AI cannot confirm that your actual records are complete, that the correct filters are active, or that the dashboard formulas point to the intended population simply because it has recommended an approach.
+
+**Question 7:** Based on your experience in this lab:
+
+- Identify one benefit of using Copilot to analyze employment data.
+- Identify one limitation or risk.
+- Describe one specific independent check you would perform in Excel before sharing the results with a manager.
+
+Use an example from this lab to support your answer. Simply asking Copilot to confirm its own recommendation is not independent verification.
+
+**Inspect what you expect!**
