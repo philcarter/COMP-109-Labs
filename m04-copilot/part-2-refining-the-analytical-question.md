@@ -2,23 +2,48 @@
 
 ### Part 2: Refining the Analytical Question
 
-A good chart depends on the question you want to answer. Your manager now wants to compare **return and volatility together**, not just returns.
+The same dataset can answer different business questions. A chart that is appropriate for one question may not be the best choice for another.
+
+Your manager now wants to **examine the relationship between one-year return and annualized volatility**, instead of simply comparing returns.
+
+Suppose the data from Part 1 are entered in these worksheet cells:
+
+| Cell range | Contents |
+| --- | --- |
+| A1:A5 | Investment names and heading |
+| B1:B5 | One-year returns and heading |
+| C1:C5 | Annualized volatility and heading |
 
 #### Step 1: Continue Your Conversation
 
 Enter:
 
-> My manager has changed the question. We now want to examine the relationship between one-year return and annualized volatility. Here are the figures: Fund A: 6.0% return, 8.0% volatility; Fund B: 8.5% return, 13.0% volatility; Fund C: 5.5% return, 6.0% volatility; Fund D: 10.0% return, 19.0% volatility. Recommend an Excel chart type, specify what belongs on each axis, and explain why it is more appropriate than the chart you recommended earlier. Do not assume that a relationship proves causation.
+> My manager has changed the question. We now want to examine the relationship between one-year return and annualized volatility.
+>
+> The worksheet contains these fictional figures:
+> - Fund A: 6.0% return, 8.0% volatility
+> - Fund B: 8.5% return, 13.0% volatility
+> - Fund C: 5.5% return, 6.0% volatility
+> - Fund D: 10.0% return, 19.0% volatility
+>
+> Investment names are in A2:A5, one-year returns are in B2:B5, and annualized volatility is in C2:C5. Row 1 contains the headings.
+>
+> Recommend an Excel chart type for examining the relationship between the two numeric variables. Treat volatility as the explanatory variable and return as the variable being examined.
+>
+> Specify the horizontal and vertical axes, the corresponding numeric cell ranges, and how each investment should be identified. Explain why your chart is better suited to this question than your original recommendation.
+>
+> Do not assume that a relationship proves causation or predicts future investment returns.
 
-#### Step 2: Ask for a Clearer Explanation
+Read Copilot's response.
 
-Enter:
+#### Step 2: Check the Recommendation
 
-> Explain your recommendation in plain language for someone who has just learned about Excel charts. What question will this chart help the manager answer, and what will it *not* establish?
+Use the Module 4 lecture and the original dataset to evaluate Copilot's chart selection and assigned axes. Identify where Fund B should appear on the chart by writing its horizontal and vertical coordinates.
+
+Consider whether the chart would allow you to examine a relationship without implying that one variable necessarily causes the other.
 
 #### Step 3: Answer the Questions
 
-**Question 3:** What chart did Copilot recommend now, and what did it place on each axis?  
-**Question 4:** Why did the changed business question require a different chart? Explain in your own words.
+**Question 3:** What chart did Copilot recommend? Identify the horizontal and vertical variables, their worksheet ranges, and Fund B's coordinates.
 
----
+**Question 4:** Why is the chart in Part 2 more appropriate for the new business question than the chart in Part 1? Explain what the chart can help the manager understand and identify one conclusion that cannot be established from these four observations.
