@@ -4,34 +4,38 @@
 
 **Scenario**
 
-You are helping a company determine whether call center employees worked overtime. Any employee working **more than 40 hours per week** is classified as **Overtime**. An employee working 40 hours or less is classified as **Regular**.
+You are helping a company determine whether call center employees worked overtime. For this fictional staffing worksheet, an employee who works more than 40 hours per week is classified as **Overtime**. An employee who works 40 hours or less is classified as **Regular**.
 
-| Cell | Contents |
-|---|---|
-| A1 | Employee |
-| B1 | Hours Worked |
-| C1 | Status |
-| A2 | Employee 1 |
-| B2 | 42 |
-| A3 | Employee 2 |
-| B3 | 38 |
-| A4 | Employee 3 |
-| B4 | 45 |
+The classification is a simplified business rule for this exercise, not a calculation of overtime pay.
+
+| Row | Column A | Column B | Column C |
+| --- | --- | ---: | --- |
+| 1 | Employee | Hours Worked | Status |
+| 2 | Employee 1 | 42 | |
+| 3 | Employee 2 | 38 | |
+| 4 | Employee 3 | 45 | |
+
+Before asking Copilot, consider which Excel function from Module 3 could be used to make this decision.
 
 #### Step 1: Open Microsoft Copilot
 
-- Go to [Microsoft Copilot](https://copilot.microsoft.com/).
+- Go to <a href="https://copilot.cloud.microsoft/home" target="_blank" rel="noopener noreferrer">Microsoft Copilot</a>.
 - Start a new conversation.
 
 #### Step 2: Enter This Prompt
 
-> I am a college student learning Microsoft Excel 365/2021. I am creating a staffing worksheet for a customer service call center. Column B contains hours worked. I need a formula in C2 that displays "Overtime" when an employee worked more than 40 hours and "Regular" when they worked 40 hours or less. Recommend the formula and explain how it works.
+> I am a college student learning Microsoft Excel. I am creating a staffing worksheet for a customer service call center.
+>
+> Column B contains weekly hours worked as numbers. The first employee's hours are in B2.
+>
+> I need a formula in C2 that displays "Overtime" when the employee worked more than 40 hours and "Regular" when the employee worked 40 hours or less.
+>
+> Use the IF function. Provide the formula and explain its logical test and the two possible results in beginner-friendly terms.
 
-Read Copilot's response.
+Read Copilot's response. Compare the formula to the business rule.
 
 #### Step 3: Answer the Questions
 
-**Question 1:** What formula did Copilot recommend?  
-**Question 2:** How did Copilot explain the formula? Summarize its explanation in your own words.
+**Question 1:** What formula did Copilot recommend?
 
----
+**Question 2:** Explain in your own words how the formula works. What is the logical test, what happens when the test is true or false, and what result should an employee who worked exactly 40 hours receive?
