@@ -2,6 +2,16 @@
 
 ### Part 4: Evaluating Copilot
 
-Copilot can help identify formula problems, but its suggestions still require verification.
+AI can help you develop formulas, explain unfamiliar functions, and investigate errors. However, even a formula that Excel accepts may produce misleading results.
 
-**Question 7:** Describe one advantage and one limitation of using Copilot to develop or troubleshoot Excel formulas. Explain how you would verify an AI-generated formula before using it in an important business spreadsheet.
+Copilot can suggest test cases, but its own predictions are not independent verification. Use your knowledge of the business rule and Excel to check the results yourself.
+
+**Question 7:** Based on your experience in this lab:
+
+- Identify one advantage of using Copilot to develop or troubleshoot Excel formulas.
+- Identify one limitation or risk.
+- Describe a specific check, separate from simply asking Copilot whether the formula is correct, that you would perform before using the formula in an important business worksheet.
+
+Use an example from this lab to support your answer.
+
+**Inspect what you expect!**
